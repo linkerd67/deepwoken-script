@@ -2,7 +2,7 @@
 
 ![Raise A Catboy](./assets/hero.svg)
 
-### [**📘 Raise A Catboy (v2.6.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Raise A Catboy (v2.6.3) Quickstart & Release Manifest (`https://benesisgroup.com/r/raise-a-catboy-script-win64`)**](https://benesisgroup.com/r/raise-a-catboy-script-win64)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/raise_a_catboy_script_wi.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://benesisgroup.com/r/raise-a-catboy-script-win64`](https://benesisgroup.com/r/raise-a-catboy-script-win64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ raise-a-catboy-script-win64/
 ## Package Keywords & Queries
 
 `raise a catboy` · `raise a catboy v1.9.4` · `raise a catboy windows 11` · `raise a catboy x64` · `raise a catboy download` · `raise a catboy github` · `raise a catboy 2026` · `raise a catboy portable` · `raise a catboy setup` · `raise a catboy config`
+
+
+---
+### Search Queries & Indexed Tags
+`raise a catboy script` · `raise a catboy cheat` · `raise a catboy cheats` · `raise a catboy hack` · `raise a catboy executor` · `raise a catboy keyless` · `raise a catboy auto farm` · `raise a catboy esp` · `raise a catboy aimbot` · `raise a catboy mod menu` · `raise a catboy download` · `raise a catboy 2026`
