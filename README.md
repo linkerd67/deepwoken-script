@@ -1,59 +1,24 @@
-# Raise A Catboy — Client Plugin & Configuration Pack (v2.6.3 · Windows 10/11 x64)
+<div align="center">
 
-![Raise A Catboy](./assets/hero.svg)
+# Deepwoken Auto-Parry, ESP & Layer 2 Chest Script (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Raise A Catboy (v2.6.3) Quickstart & Release Manifest (`https://benesisgroup.com/r/raise-a-catboy-script-win64`)**](https://benesisgroup.com/r/raise-a-catboy-script-win64)
+### [**⬇ DOWNLOAD DEEPWOKEN AUTO-PARRY, ESP & LAYER 2 CHEST SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/deepwoken-script)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/deepwoken-script)](https://sowcommunity.com/r/deepwoken-script)**
 
----
-
-## Module Highlights & Preset Management (`v2.6.3`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/raise_a_catboy_script_wi.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://benesisgroup.com/r/raise-a-catboy-script-win64`](https://benesisgroup.com/r/raise-a-catboy-script-win64) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.6.3`)
+## Overview & Compatibility
 
-![Raise A Catboy Interface](./assets/interface_preview.svg)
+**Deepwoken Auto-Parry, ESP & Layer 2 Chest Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/raise_a_catboy_script_wi.json`)
-
-```json
-{
-  "package": "raise-a-catboy-script-win64",
-  "target": "Raise A Catboy",
-  "version": "v2.6.3",
-  "arch": "x86_64",
-  "salt": "693e6f"
-}
-```
-
-## Repository Layout
-
-```text
-raise-a-catboy-script-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/raise_a_catboy_script_wi.json
-├── src/core_693e.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/deepwoken-script**](https://sowcommunity.com/r/deepwoken-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`raise a catboy` · `raise a catboy v1.9.4` · `raise a catboy windows 11` · `raise a catboy x64` · `raise a catboy download` · `raise a catboy github` · `raise a catboy 2026` · `raise a catboy portable` · `raise a catboy setup` · `raise a catboy config`
-
-
----
 ### Search Queries & Indexed Tags
-`raise a catboy script` · `raise a catboy cheat` · `raise a catboy cheats` · `raise a catboy hack` · `raise a catboy executor` · `raise a catboy keyless` · `raise a catboy auto farm` · `raise a catboy esp` · `raise a catboy aimbot` · `raise a catboy mod menu` · `raise a catboy download` · `raise a catboy 2026`
+`deepwoken auto-parry, esp & layer 2 chest script script` · `deepwoken auto-parry, esp & layer 2 chest script cheat` · `deepwoken auto-parry, esp & layer 2 chest script cheats` · `deepwoken auto-parry, esp & layer 2 chest script hack` · `deepwoken auto-parry, esp & layer 2 chest script executor` · `deepwoken auto-parry, esp & layer 2 chest script keyless` · `deepwoken auto-parry, esp & layer 2 chest script auto farm` · `deepwoken auto-parry, esp & layer 2 chest script esp` · `deepwoken auto-parry, esp & layer 2 chest script aimbot` · `deepwoken auto-parry, esp & layer 2 chest script mod menu` · `deepwoken auto-parry, esp & layer 2 chest script download` · `deepwoken auto-parry, esp & layer 2 chest script 2026`
